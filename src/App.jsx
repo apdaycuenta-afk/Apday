@@ -134,8 +134,8 @@ function App() {
   return <div className={`app ${dark ? "dark" : "light"}`} style={{"--accent":color}}>
     <header className="topbar">
       <div className="brand">
-        <img src="/logo.jpg" alt="Logotipo de PULSO" />
-        <div><strong>PULSO</strong><small>Tu progreso, hecho visible.</small></div>
+        <img src="/apday-logo.png" alt="Logotipo de APDAY" />
+        <div><strong>APDAY</strong><small>Tu progreso, hecho visible.</small></div>
       </div>
       <button className="icon-button mobile-menu" onClick={()=>setMenuOpen(v=>!v)} aria-label="Abrir menú"><Menu size={20}/></button>
       <div className="top-actions">
@@ -152,7 +152,7 @@ function App() {
         </button>)}
         <div className="sidebar-bottom">
           <div className="mini-tip"><Sparkles size={17}/><b>Un paso a la vez</b><p>La constancia también incluye descansar y reajustar tus planes.</p></div>
-          <small> PULSO · Versión 1.0</small>
+          <small> APDAY · Versión 1.0</small>
         </div>
       </aside>
 
@@ -183,7 +183,7 @@ function App() {
           <div className="panel note-panel"><HelpCircle size={19}/><p><b>¿Cómo se calculan?</b><br/>El promedio por actividad promedia todas las puntuaciones registradas. El promedio por categoría calcula primero la media de cada categoría y después promedia esas categorías. Las actividades pendientes no cuentan.</p></div>
         </section>}
 
-        {page === "Tutorial" && <section><div className="page-heading"><div><span className="eyebrow">CENTRO DE AYUDA</span><h1>Tutorial</h1><p className="muted">Aprende cómo funciona cada botón y espacio de PULSO.</p></div><div className="help-badge"><GraduationCap size={22}/></div></div>
+        {page === "Tutorial" && <section><div className="page-heading"><div><span className="eyebrow">CENTRO DE AYUDA</span><h1>Tutorial</h1><p className="muted">Aprende cómo funciona cada botón y espacio de APDAY.</p></div><div className="help-badge"><GraduationCap size={22}/></div></div>
           <div className="tutorial-layout"><div className="panel tutorial-menu">{["Primeros pasos","Inicio y actividades","Crear una rutina","Calificar actividades","Alarmas y notificaciones","Estadísticas","Personalización","Cierre diario"].map(t=><button key={t} className={tutorial===t?"selected":""} onClick={()=>setTutorial(t)}>{t}<ChevronRight size={16}/></button>)}</div>
           <div className="panel tutorial-content"><span className="eyebrow">GUÍA PASO A PASO</span><h2>{tutorial}</h2><TutorialText topic={tutorial}/></div></div>
         </section>}
@@ -229,7 +229,7 @@ function ActivityCard({activity:a,onScore,onEdit,onDelete,showDays=false}) {
 }
 function TutorialText({topic}) {
   const content = {
-    "Primeros pasos":["PULSO te ayuda a convertir tus objetivos en actividades programadas y observables.","Empieza creando una actividad con nombre, categoría, horario y días de repetición.","Al terminar, entra en Calificar y registra tu puntuación de 0 a 100."],
+    "Primeros pasos":["APDAY te ayuda a convertir tus objetivos en actividades programadas y observables.","Empieza creando una actividad con nombre, categoría, horario y días de repetición.","Al terminar, entra en Calificar y registra tu puntuación de 0 a 100."],
     "Inicio y actividades":["Inicio muestra las actividades que corresponden al día actual.","Cada tarjeta presenta el horario, categoría, alarmas y estado de evaluación.","Usa Calificar para registrar cómo te fue; puedes dejar una actividad pendiente."],
     "Crear una rutina":["En Rutina, pulsa Nueva actividad.","Escribe el nombre, elige una categoría y establece la hora de inicio y finalización.","Selecciona los días en que se repetirá y configura las alarmas de esa actividad."],
     "Calificar actividades":["Pulsa Calificar en una tarjeta.","Mueve el control entre 0 y 100. La opción 0 está dentro del evaluador.","Guarda la puntuación. Las actividades pendientes no entran en los promedios."],
