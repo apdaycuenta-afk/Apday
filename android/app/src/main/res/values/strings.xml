@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Apday</string>
+    <string name="title_activity_main">Apday</string>
+    <string name="package_name">com.apday.app</string>
+    <string name="custom_url_scheme">com.apday.app</string>
+</resources>
